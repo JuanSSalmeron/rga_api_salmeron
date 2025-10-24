@@ -1,0 +1,22 @@
+name: chatbot_rag_fastapi
+description: Chatbot RAG conectado a FastAPI
+version: 1.0.0
+
+environment:
+  sdk: '^3.9.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.7.0
+  provider: ^6.1.2
+  flutter_spinkit: ^5.2.0
+
+dev_dependencies:
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/bg_healthy.jpg
